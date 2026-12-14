@@ -1,0 +1,4 @@
+/build/
+/events.log
+/server.out
+__pycache__/
